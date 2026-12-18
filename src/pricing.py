@@ -1,6 +1,6 @@
 """Pricing helpers used by notebooks/orders_report.py."""
 
-TAX_RATE = 0.08
+TAX_RATE = 0.10
 
 
 def add_tax(amount: float) -> float:
